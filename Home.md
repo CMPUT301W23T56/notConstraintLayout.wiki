@@ -17,7 +17,7 @@
 # Project Milestones
 
 * Part 1
-[Team] (https://github.com/CMPUT301W23T56/notConstraintLayout.wiki.git)
+ -- [Team](https://github.com/CMPUT301W23T56/notConstraintLayout/wiki/Team)
 
 * Part 2
 
