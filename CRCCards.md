@@ -29,7 +29,7 @@
 |Show QR codes nearby|User|
 |Stores location of nearby QR codes| QR code|
 |Show the point of nearby QR code| Geo location|
-|Show the point of nearby QR code| Wallet|
+|| Wallet|
 
 ### QR code
 
