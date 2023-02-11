@@ -110,5 +110,5 @@ Ask the user what information they want to show other players|Camera|
 
 | Responsibilities | Collaborates  |
 | ------------- |------------- |
-|Generate a visual representation of Q code that is unique to th QR code |QR code|
+|Generate a visual representation of QR code that is unique to the QR code |QR code|
 ||User|
