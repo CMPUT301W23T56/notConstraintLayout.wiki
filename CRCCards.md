@@ -1,4 +1,4 @@
-# PlayrProfile
+## PlayerProfile
 
 | Resbonsbilities | Collaborates  |
 | ------------- |------------- |
