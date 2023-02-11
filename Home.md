@@ -22,7 +22,7 @@
  -- [Team](https://github.com/CMPUT301W23T56/notConstraintLayout/wiki/Team)
 
 * Part 2
-
+-- [CRCCards](https://github.com/CMPUT301W23T56/notConstraintLayout/wiki/CRCCards)
 
 * Part 3
 
