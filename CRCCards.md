@@ -103,7 +103,7 @@ Ask the user what information they want to show other players|Camera|
 
 | Responsibilities | Collaborates  |
 | ------------- |------------- |
-|make sure the photo is appropriately sized and not too large|Photo|
+|Make sure the photo is appropriately sized and not too large|Photo|
 
 
 ### Visual Representation
