@@ -2,7 +2,8 @@
 # Project Demo
 **Click on image to [view demo](https://youtu.be/3k4Dd3Zq948)**
 
-<a href="https://youtu.be/3k4Dd3Zq948" target="_blank"><img src="https://user-images.githubusercontent.com/68106433/218534964-11ad8452-2921-429a-b3e0-9404eb408021.png" alt="Project Demo" border="10" /></a>
+<a href="https://youtu.be/3k4Dd3Zq948" target="_blank"><img src="https://user-images.githubusercontent.com/68106433/218574266-7e76798a-ea82-4d37-a5f5-3570cc4960b5.png" alt="Project Demo" border="10" /></a>
+
 # Screen Mockups
 
 ### Sign Up Page and main user activity
