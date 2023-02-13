@@ -7,7 +7,6 @@
 
 ### Sign Up Page and main user activity
 ![image](https://user-images.githubusercontent.com/68106433/218522957-f2b24688-1e60-4f5b-97b8-7506aebf1f4a.png)
-
 ### Adding a QR code
 <img width="597" alt="image" src="https://user-images.githubusercontent.com/68106433/218553367-de11297e-8432-4602-9783-765044088477.png">
 
