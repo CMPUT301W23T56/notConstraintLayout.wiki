@@ -18,6 +18,8 @@
 
 [02-10-2023](https://github.com/CMPUT301W23T56/notConstraintLayout/wiki/10th-Feb,-2023)
 
+[02-12-2023](https://github.com/CMPUT301W23T56/notConstraintLayout/wiki/12th-Feb,-2023)
+
 # Project Milestones
 
 * Part 1
